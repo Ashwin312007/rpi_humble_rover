@@ -1,0 +1,9 @@
+<library path="rpi_bot_hardware">
+  <class name="rpi_bot_hardware/RpiDiffDriveHardware"
+         type="rpi_bot_hardware::RpiDiffDriveHardware"
+         base_class_type="hardware_interface::SystemInterface">
+    <description>
+      ROS 2 Control SystemInterface hardware plugin for Raspberry Pi differential-drive motor drivers via lgpio.
+    </description>
+  </class>
+</library>

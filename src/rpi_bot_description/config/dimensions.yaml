@@ -1,0 +1,24 @@
+# Physical dimensions and inertial properties of rpi_bot (SI units: m, kg)
+chassis_length: 0.40
+chassis_width: 0.40
+chassis_height: 0.08
+chassis_mass: 2.5
+
+wheel_radius: 0.033
+wheel_width: 0.026
+wheel_separation: 0.42
+wheel_mass: 0.15
+
+caster_radius: 0.015
+caster_offset_x: -0.16
+caster_mass: 0.05
+
+lidar_x: 0.0
+lidar_y: 0.0
+lidar_z: 0.075
+lidar_radius: 0.035
+lidar_height: 0.04
+
+camera_x: 0.18
+camera_y: 0.0
+camera_z: 0.035
